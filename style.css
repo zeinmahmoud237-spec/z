@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0d0d0d;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+/* HERO SECTION */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 10%;
+    min-height: 100vh;
+}
+.big-title span{
+
+text-shadow:red;
+
+
+}
+.hero .tt{
+
+transform: translateX(90px);
+  
+}
+
+
+   .hero .subtitle{
+font-size: larger;
+font-weight: bold;
+  color:chartreuse;
+}
+
+.hero #rr{
+font-size: 70px;
+
+color:chartreuse;
+
+}
+
+
+.big-title {
+    font-size: clamp(60px, 10vw, 150px);
+    font-weight: 900;
+    line-height: 0.85;
+    letter-spacing: -2px;
+    text-transform: uppercase;
+
+    background: linear-gradient(90deg, #ffffff 0%,black 50%, #ffffff 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation: shine 6s forwards infinite;
+}
+
+@keyframes shine {
+    to {
+        background-position: 200% center;
+    }
+}
+
+
+.subtitle {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #aaa;
+    letter-spacing: 2px;
+}
+
+.hero-image img {
+    width: 180px;   /* Small image */
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #222;
+    transition: 0.4s ease;
+}
+
+.hero-image img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px rgba(255,255,255,0.2);
+}
+
+/* ABOUT SECTION */
+.about {
+    padding: 100px 10%;
+    background: #111;
+}
+
+.about h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 600px;
+    color: #bbb;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills span {
+    padding: 10px 20px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 30px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.skills span:hover {
+    background: white;
+    color: black;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media(max-width: 1000px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .big-title {
+        font-size: 70px;
+    }
+
+    .hero-image {
+        margin-top: 40px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+/* Project Viewer */
+.project-viewer {
+    padding: 100px 10%;
+    background: #111;
+    display: none;
+}
+
+.project-viewer h2 {
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+.viewer-container {
+    width: 100%;
+    height: 600px;
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.viewer-container iframe {
+    width: 100%;
+    height: 100%;
+    background: white;
+}
+
+/* Button Style */
+.project-card button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: white;
+    color: black;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.project-card button:hover {
+    background: #ccc;
+}
+
+
+.project-card{
+
+
+text-align: center;
+
+}
+
+
+
